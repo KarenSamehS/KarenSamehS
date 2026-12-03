@@ -1,110 +1,73 @@
+# Karen Sameh | Software Engineer
 
-# Karen Sameh
+I build backend applications, full-stack solutions, and AI-powered systems. Computer and Communications Engineering graduate from Alexandria University, with hands-on experience in software development, machine learning, and deep learning.
 
-### Software Engineer | Backend & Full-Stack Development | AI/ML
+## Projects
 
-Computer and Communications Engineering graduate from **Alexandria University** (GPA: 3.63/4.0 – Excellent), interested in building scalable software solutions and intelligent applications.
+| Project | What it shows | Headline result |
+|---|---|---|
+| **VectroLoop** | ECG-to-VCG transformation, PyTorch, FastAPI, React, PostgreSQL | Macro F1: 0.720 · AUC: 0.943 · U-Net Dice: 0.945 |
+| [StaffConnect](https://github.com/KarenSamehS/Django-based-internal-staff-portal-with-Docker-support) | Django, Docker, SMTP integration, database management | Full-stack employee management portal |
+| [PHP Car Rental System](https://github.com/KarenSamehS/car_rental_system) | PHP OOP, MySQL, backend development | Database-driven rental management system |
+| [Reliable UDP & HTTP Proxy](https://github.com/KarenSamehS/Reliable-UDP-with-HTTP-Proxy) | Networking, reliable data transfer, HTTP proxy | Network programming |
+| [Java Chess](https://github.com/KarenSamehS/ChessGameJava) | Java, OOP, game development | Object-oriented game implementation |
+| [Connect4 AI](https://github.com/KarenSamehS/AI-Connect4) | AI algorithms, game logic, decision-making | AI-based game implementation |
 
-My experience spans backend development, full-stack engineering, and AI/ML, combining software engineering principles with practical problem-solving.
+*VectroLoop was developed as an A+ graduation project. Source code is not publicly available.*
 
-- 🎓 B.Sc. in Computer and Communications Engineering — Alexandria University, 2026
-- 💻 Focused on Backend Engineering, Full-Stack Development, and AI-powered applications
-- 🤖 Hands-on experience with machine learning, deep learning, NLP, and computer vision
-- 🚀 Experienced in developing REST APIs, database-driven applications, and ML pipelines
-- 🌍 Based in Egypt | Open to remote opportunities and relocation
 
----
+*VectroLoop source code is not publicly available.*
 
-## 🚀 Featured Projects
+## Skills
 
-### 🫀 VectroLoop — Graduation Project
+**Languages & Data**
 
-**VCG-Based Advanced Heart Disease Detection & Classification**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-- Developed as a team graduation project at Alexandria University (Grade: A+).
-- Applied ECG-to-VCG transformation using the Kors method.
-- Implemented and evaluated four deep learning models using PyTorch.
-- Developed a full-stack application using FastAPI, React, TypeScript, and PostgreSQL.
-- Achieved Macro F1: 0.720, AUC: 0.943, and U-Net Dice: 0.945.
+**AI & Machine Learning**
 
-*Source code is not publicly available.*
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-### Other Projects
+**Backend & Frontend**
 
-- **[StaffConnect](https://github.com/KarenSamehS/Django-based-internal-staff-portal-with-Docker-support):** Django-based employee management portal with Docker and SMTP integration.
-- **[PHP Car Rental System](https://github.com/KarenSamehS/car_rental_system):** Database-driven application using PHP OOP and MySQL.
-- **[Reliable UDP & HTTP Proxy](https://github.com/KarenSamehS/Reliable-UDP-with-HTTP-Proxy):** Networking, reliable data transfer, and HTTP proxy implementation.
-- **[Java Chess](https://github.com/KarenSamehS/ChessGameJava):** Object-oriented programming and game development.
-- **[Connect4 AI](https://github.com/KarenSamehS/AI-Connect4):** Game AI and decision-making algorithms.
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 
----
+**Databases & Tools**
 
-## 💼 Professional Experience
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
-### Innov8 — Backend Development Intern
-*July 2025*
+## Education
 
-- Developed a user registration and management module using vanilla PHP and OOP.
-- Designed MySQL database schemas and implemented backend validation and sanitization.
-- Applied security practices to mitigate common vulnerabilities, including XSS.
-- Collaborated using GitHub and Agile development practices.
+**Alexandria University | Faculty of Engineering**
 
-### Orange Digital Center & Digital HUB — AI Engineer Intern
-*January – February 2025*
+Bachelor's in Computer and Communications Engineering  
+October 2021 – July 2026 · GPA: 3.63/4.00 · Excellent
 
-- Worked on NLP tasks involving Arabic BERT/GPT-based sentiment analysis.
-- Developed image classification models, achieving 94% validation accuracy on a classification task.
-- Explored GANs, VAEs, and generative model evaluation using FID.
+## Experience
 
-### Brightskies — HPC / Software Engineer Intern
-*July – September 2024*
+- **Innov8** — Backend Development Intern (2025)
+- **Orange Digital Center & Digital HUB** — AI Engineer Intern (2025)
+- **Brightskies** — HPC / Software Engineer Intern (2024)
 
-- Implemented parallel computing solutions using C++ and OpenMP.
-- Worked on numerical computing and heat equation simulation.
-- Used CMake, GitLab CI/CD, and Docker in the development workflow.
+## Links
 
----
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-
-Python · JavaScript · TypeScript · Java · C++ · C · PHP · SQL · Bash
-
-**Backend Development**
-
-Django · Django REST Framework · FastAPI · Node.js · Express.js · PHP OOP · REST APIs
-
-**Frontend Development**
-
-React · TypeScript · HTML · CSS
-
-**AI / Machine Learning**
-
-PyTorch · TensorFlow · Scikit-learn · Hugging Face · BERT · GPT · NLP · Computer Vision · CNNs · GANs · VAEs
-
-**Databases**
-
-PostgreSQL · MySQL · SQLite
-
-**Tools & Technologies**
-
-Git · GitHub · GitLab · Docker · Linux · CMake · OpenMP · CI/CD
-
----
-
-## 🎓 Education
-
-**Alexandria University**
-
-Bachelor's in Computer and Communications Engineering
-
-2021 – 2026 | GPA: 3.63/4.0 | Excellent
-
----
-
-I'm always interested in connecting with engineers, developers, and teams working on interesting software and AI projects.
-
-- 📧 Email: karensamehsabry@gmail.com
-- 💼 LinkedIn: [Connect with me]((https://www.linkedin.com/in/karen-sameh-5279752b0/))
+[LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/karen-sameh-5279752b0/)) · [Email](mailto:karensamehsabry@gmail.com) · [GitHub](https://github.com/KarenSamehS)
 
