@@ -7,6 +7,9 @@ I build backend applications, full-stack solutions, and AI-powered systems. Comp
 | Project | What it shows | Headline result |
 |---|---|---|
 | **VectroLoop** | ECG-to-VCG transformation, PyTorch, FastAPI, React, PostgreSQL | Macro F1: 0.720 · AUC: 0.943 · U-Net Dice: 0.945 |
+
+| [Movies Management API](https://github.com/KarenSamehS/movies-management-api) | Node.js, Express.js, REST APIs, backend development | Backend API development and movie management |
+| [Simple Chat App](https://github.com/KarenSamehS/chat-application-nodejs) | Node.js, Express.js, real-time communication | Client-server communication and chat functionality |
 | [StaffConnect](https://github.com/KarenSamehS/Django-based-internal-staff-portal-with-Docker-support) | Django, Docker, SMTP integration, database management | Full-stack employee management portal |
 | [PHP Car Rental System](https://github.com/KarenSamehS/car_rental_system) | PHP OOP, MySQL, backend development | Database-driven rental management system |
 | [Reliable UDP & HTTP Proxy](https://github.com/KarenSamehS/Reliable-UDP-with-HTTP-Proxy) | Networking, reliable data transfer, HTTP proxy | Network programming |
@@ -66,5 +69,5 @@ October 2021 – July 2026 · GPA: 3.63/4.00 · Excellent
 
 ## Links
 
-[LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/karen-sameh-5279752b0/)) · [Email](mailto:karensamehsabry@gmail.com) · [GitHub](https://github.com/KarenSamehS)
+[LinkedIn](https://www.linkedin.com/in/karen-sameh-5279752b0/) · [Email](mailto:karensamehsabry@gmail.com) · [GitHub](https://github.com/KarenSamehS)
 
