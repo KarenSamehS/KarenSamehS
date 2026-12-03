@@ -31,9 +31,9 @@ My experience spans backend development, full-stack engineering, and AI/ML, comb
 
 ### Other Projects
 
-- **[StaffConnect]((https://github.com/KarenSamehS/Django-based-internal-staff-portal-with-Docker-support)):** Django-based employee management portal with Docker and SMTP integration.
-- **[PHP Car Rental System]((https://github.com/KarenSamehS/car_rental_system)):** Database-driven application using PHP OOP and MySQL.
-- **[Reliable UDP & HTTP Proxy]((https://github.com/KarenSamehS/Reliable-UDP-with-HTTP-Proxy)):** Networking, reliable data transfer, and HTTP proxy implementation.
+- **[StaffConnect](https://github.com/KarenSamehS/Django-based-internal-staff-portal-with-Docker-support):** Django-based employee management portal with Docker and SMTP integration.
+- **[PHP Car Rental System](https://github.com/KarenSamehS/car_rental_system):** Database-driven application using PHP OOP and MySQL.
+- **[Reliable UDP & HTTP Proxy](https://github.com/KarenSamehS/Reliable-UDP-with-HTTP-Proxy):** Networking, reliable data transfer, and HTTP proxy implementation.
 - **[Java Chess](https://github.com/KarenSamehS/ChessGameJava):** Object-oriented programming and game development.
 - **[Connect4 AI](https://github.com/KarenSamehS/AI-Connect4):** Game AI and decision-making algorithms.
 
