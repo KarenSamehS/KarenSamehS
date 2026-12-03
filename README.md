@@ -15,9 +15,6 @@ I build backend applications, full-stack solutions, and AI-powered systems. Comp
 
 *VectroLoop was developed as an A+ graduation project. Source code is not publicly available.*
 
-
-*VectroLoop source code is not publicly available.*
-
 ## Skills
 
 **Languages & Data**
