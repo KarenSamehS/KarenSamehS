@@ -7,7 +7,6 @@ I build backend applications, full-stack solutions, and AI-powered systems. Comp
 | Project | What it shows | Headline result |
 |---|---|---|
 | **VectroLoop** | ECG-to-VCG transformation, PyTorch, FastAPI, React, PostgreSQL | Macro F1: 0.720 · AUC: 0.943 · U-Net Dice: 0.945 |
-
 | [Movies Management API](https://github.com/KarenSamehS/movies-management-api) | Node.js, Express.js, REST APIs, backend development | Backend API development and movie management |
 | [Simple Chat App](https://github.com/KarenSamehS/chat-application-nodejs) | Node.js, Express.js, real-time communication | Client-server communication and chat functionality |
 | [StaffConnect](https://github.com/KarenSamehS/Django-based-internal-staff-portal-with-Docker-support) | Django, Docker, SMTP integration, database management | Full-stack employee management portal |
